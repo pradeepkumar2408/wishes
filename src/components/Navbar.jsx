@@ -29,7 +29,6 @@ export default function Navbar({ recipientName }) {
         <li><a href="#cake" className="nav-link-btn">Make a Wish</a></li>
         <li><a href="#letter" className="nav-link-btn">Secret Letter</a></li>
         <li><a href="#reasons" className="nav-link-btn">Why You're Special</a></li>
-        <li><a href="#countdown" className="nav-link-btn">Countdown</a></li>
       </ul>
 
       <div className="navbar-actions">

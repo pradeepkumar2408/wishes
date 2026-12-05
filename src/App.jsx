@@ -8,7 +8,6 @@ import BirthdayCake from './components/BirthdayCake';
 import LetterReveal from './components/LetterReveal';
 import CelebrationBalloons from './components/CelebrationBalloons';
 import FlipCards from './components/FlipCards';
-import Countdown from './components/Countdown';
 import Footer from './components/Footer';
 import ClickHeartBurst from './components/ClickHeartBurst';
 
@@ -114,13 +113,6 @@ export default function App() {
         <FlipCards
           reasons={data.reasons}
           recipientName={data.recipientName}
-        />
-
-        {/* Countdown to Milestone */}
-        <Countdown
-          birthdayDate={data.birthdayDate}
-          recipientName={data.recipientName}
-          age={data.age}
         />
       </main>
 
