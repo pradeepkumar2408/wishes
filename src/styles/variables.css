@@ -1,0 +1,184 @@
+/* CSS Custom Properties & Design Tokens */
+:root {
+  /* Default Theme: Midnight Galaxy */
+  --bg-primary: #0f1123;
+  --bg-secondary: #1a1c38;
+  --bg-card: rgba(26, 28, 56, 0.85);
+  --bg-card-hover: rgba(36, 39, 78, 0.95);
+  --bg-glass: rgba(26, 28, 56, 0.7);
+  --border-glass: rgba(255, 107, 129, 0.3);
+  
+  --primary: #ff5e7e;
+  --primary-hover: #ff3b61;
+  --primary-light: #3d2440;
+  --primary-glow: rgba(255, 94, 126, 0.5);
+
+  --accent-gold: #f59e0b;
+  --accent-sparkle: #ffd700;
+  --accent-purple: #9d4edd;
+  --accent-rose: #ff758c;
+
+  --text-main: #f8f9fa;
+  --text-muted: #cbd5e1;
+  --text-light: #94a3b8;
+  --text-white: #ffffff;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-handwriting: 'Dancing Script', cursive;
+  --font-cursive: 'Great Vibes', cursive;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(255, 94, 126, 0.12);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 35px var(--primary-glow);
+  --shadow-polaroid: 0 16px 40px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.2);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing Base */
+  --space-unit: 8px;
+  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-bounce: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Theme: Rose Gold Dream */
+[data-theme="rose"] {
+  --bg-primary: #fff7f9;
+  --bg-secondary: #ffebf0;
+  --bg-card: rgba(255, 255, 255, 0.85);
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  --border-glass: rgba(255, 182, 193, 0.4);
+  --primary: #ff4d79;
+  --primary-hover: #e03260;
+  --primary-light: #ffd1dc;
+  --primary-glow: rgba(255, 77, 121, 0.35);
+  --text-main: #2d1822;
+  --text-muted: #7a5c68;
+  --text-light: #a3828f;
+  --shadow-polaroid: 0 12px 32px rgba(45, 24, 34, 0.12), 0 2px 6px rgba(45, 24, 34, 0.08);
+}
+
+/* Theme: Lavender Dream */
+[data-theme="lavender"] {
+  --bg-primary: #f8f6ff;
+  --bg-secondary: #ede7ff;
+  --bg-card: rgba(255, 255, 255, 0.85);
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  --border-glass: rgba(186, 164, 255, 0.4);
+  --primary: #8b5cf6;
+  --primary-hover: #7c3aed;
+  --primary-light: #ddd6fe;
+  --primary-glow: rgba(139, 92, 246, 0.35);
+  --text-main: #201738;
+  --text-muted: #5e527a;
+  --text-light: #8a7ca8;
+  --shadow-polaroid: 0 12px 32px rgba(32, 23, 56, 0.12), 0 2px 6px rgba(32, 23, 56, 0.08);
+}
+
+/* Theme: Sunset Peach */
+[data-theme="peach"] {
+  --bg-primary: #fffaf5;
+  --bg-secondary: #ffeedb;
+  --bg-card: rgba(255, 255, 255, 0.88);
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  --bg-glass: rgba(255, 255, 255, 0.72);
+  --border-glass: rgba(255, 179, 138, 0.4);
+  --primary: #f97316;
+  --primary-hover: #ea580c;
+  --primary-light: #ffedd5;
+  --primary-glow: rgba(249, 115, 22, 0.35);
+  --text-main: #382114;
+  --text-muted: #78533d;
+  --text-light: #a37b65;
+  --shadow-polaroid: 0 12px 32px rgba(56, 33, 20, 0.12), 0 2px 6px rgba(56, 33, 20, 0.08);
+}
+
+/* Theme: Midnight Galaxy */
+[data-theme="midnight"] {
+  --bg-primary: #0f1123;
+  --bg-secondary: #1a1c38;
+  --bg-card: rgba(26, 28, 56, 0.85);
+  --bg-card-hover: rgba(36, 39, 78, 0.95);
+  --bg-glass: rgba(26, 28, 56, 0.7);
+  --border-glass: rgba(255, 107, 129, 0.3);
+  --primary: #ff5e7e;
+  --primary-hover: #ff3b61;
+  --primary-light: #3d2440;
+  --primary-glow: rgba(255, 94, 126, 0.5);
+  --text-main: #f8f9fa;
+  --text-muted: #cbd5e1;
+  --text-light: #94a3b8;
+  --shadow-polaroid: 0 16px 40px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Keyframe Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(2deg);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(12px) rotate(-2deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px var(--primary-glow), 0 0 30px var(--primary-glow);
+  }
+  50% {
+    box-shadow: 0 0 25px var(--primary-glow), 0 0 50px var(--primary-glow);
+  }
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  14% { transform: scale(1.15); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.18); }
+  70% { transform: scale(1); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes sparkleSpin {
+  0% { transform: rotate(0deg) scale(0.8); opacity: 0.6; }
+  50% { transform: rotate(180deg) scale(1.2); opacity: 1; }
+  100% { transform: rotate(360deg) scale(0.8); opacity: 0.6; }
+}

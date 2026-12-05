@@ -1,0 +1,127 @@
+/* Countdown & Milestone Timer */
+.countdown-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 36px 0;
+}
+
+.countdown-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  padding: 24px 20px;
+  min-width: 120px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s ease;
+}
+
+.countdown-box:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+}
+
+.countdown-number {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.countdown-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.celebration-unlocked-banner {
+  background: linear-gradient(135deg, var(--primary), #ec4899);
+  color: #ffffff;
+  padding: 20px 30px;
+  border-radius: var(--radius-lg);
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  box-shadow: var(--shadow-lg);
+  margin-top: 24px;
+  animation: pulseGlow 2s infinite;
+}
+
+/* Footer & Closing Section Styles */
+.footer-section {
+  background: linear-gradient(180deg, transparent 0%, var(--bg-secondary) 100%);
+  padding: 40px 20px 50px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-content {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.footer-memory-note {
+  font-family: var(--font-heading);
+  font-size: clamp(1.15rem, 2.3vw, 1.45rem);
+  font-style: italic;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 620px;
+  margin: 0 auto 44px auto;
+  padding: 18px 26px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(12px);
+}
+
+.footer-heart-symbol {
+  font-size: 3rem;
+  color: var(--primary);
+  display: inline-block;
+  animation: heartbeat 2s infinite;
+  margin-bottom: 20px;
+}
+
+.footer-quote {
+  font-family: var(--font-heading);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-style: italic;
+  color: var(--text-main);
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.footer-signature {
+  font-family: var(--font-handwriting);
+  font-size: 2.2rem;
+  color: var(--primary);
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.footer-fireworks-btn {
+  margin-bottom: 40px;
+}
+
+.footer-bottom-bar {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-glass);
+  font-size: 0.85rem;
+  color: var(--text-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}

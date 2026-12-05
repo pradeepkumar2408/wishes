@@ -1,0 +1,239 @@
+/* Interactive Birthday Cake Styles */
+.cake-section {
+  text-align: center;
+  position: relative;
+}
+
+.cake-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 40px auto;
+  position: relative;
+  min-height: 380px;
+}
+
+/* 3D Cake Structure */
+.cake-container {
+  position: relative;
+  width: 280px;
+  height: 220px;
+  margin: 0 auto;
+  perspective: 800px;
+}
+
+/* Plate */
+.cake-plate {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 320px;
+  height: 24px;
+  background: radial-gradient(ellipse at center, #ffffff 0%, #e2e8f0 70%, #cbd5e1 100%);
+  border-radius: 50%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), inset 0 2px 4px rgba(255, 255, 255, 0.8);
+}
+
+/* Bottom Layer */
+.cake-layer-bottom {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 240px;
+  height: 90px;
+  background: linear-gradient(to right, #f472b6, #fb7185, #f43f5e);
+  border-radius: 120px / 45px;
+  box-shadow: inset 0 -10px 15px rgba(0, 0, 0, 0.15), 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.cake-layer-bottom::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 45px;
+  background: linear-gradient(to right, #fff0f5, #fce7f3, #fed7aa);
+  border-radius: 120px / 22px;
+  border-bottom: 4px dotted #f43f5e;
+}
+
+/* Frosting Drips */
+.frosting-drips {
+  position: absolute;
+  top: 36px;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  background: repeating-linear-gradient(90deg, #fff0f5 0px, #fff0f5 20px, transparent 20px, transparent 40px);
+  border-radius: 10px;
+  opacity: 0.9;
+}
+
+/* Top Layer */
+.cake-layer-top {
+  position: absolute;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 170px;
+  height: 75px;
+  background: linear-gradient(to right, #ec4899, #f43f5e, #e11d48);
+  border-radius: 85px / 35px;
+  box-shadow: inset 0 -8px 12px rgba(0, 0, 0, 0.12);
+}
+
+.cake-layer-top::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 35px;
+  background: linear-gradient(to right, #fff5f7, #fde2e4, #fed7aa);
+  border-radius: 85px / 18px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+}
+
+/* Candles Row */
+.candles-container {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+  z-index: 30;
+}
+
+.candle {
+  width: 10px;
+  height: 44px;
+  background: repeating-linear-gradient(45deg, #ffffff, #ffffff 4px, #fbcfe8 4px, #fbcfe8 8px);
+  border-radius: 4px 4px 0 0;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.candle:hover {
+  transform: scale(1.15);
+}
+
+/* Wick */
+.candle-wick {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 8px;
+  background: #333;
+}
+
+/* Flame */
+.flame {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 22px;
+  background: radial-gradient(ellipse at bottom, #ffffff 0%, #ffeb3b 40%, #ff9800 70%, #ff5722 100%);
+  border-radius: 50% 50% 35% 35% / 60% 60% 40% 40%;
+  animation: flicker 0.8s ease-in-out infinite alternate;
+  box-shadow: 0 0 14px #ff9800, 0 0 26px #ffeb3b;
+  transform-origin: center bottom;
+}
+
+@keyframes flicker {
+  0% {
+    transform: translateX(-50%) rotate(-3deg) scale(0.95);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateX(-50%) rotate(3deg) scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-50%) rotate(-1deg) scale(1);
+    opacity: 0.95;
+  }
+}
+
+/* Smoke puff when blown out */
+.smoke-puff {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  background: rgba(180, 180, 180, 0.8);
+  border-radius: 50%;
+  animation: smokeRise 1.2s ease-out forwards;
+}
+
+@keyframes smokeRise {
+  0% {
+    opacity: 0.8;
+    transform: translateX(-50%) translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-35px) scale(3.5);
+  }
+}
+
+/* Wish Banner Card */
+.wish-card {
+  max-width: 540px;
+  margin: 30px auto 0 auto;
+  padding: 24px 30px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-md);
+  animation: fadeUp 0.5s ease;
+}
+
+.wish-instructions {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.wish-success-box {
+  background: linear-gradient(135deg, rgba(255, 77, 121, 0.1), rgba(255, 215, 0, 0.15));
+  border: 1px solid var(--primary-light);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  color: var(--primary);
+  font-family: var(--font-handwriting);
+  font-size: 1.45rem;
+  font-weight: 700;
+  animation: pulseGlow 2s infinite;
+}
+
+.blow-btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+@media (max-width: 420px) {
+  .cake-container {
+    transform: scale(0.86);
+    transform-origin: center;
+  }
+
+  .wish-card {
+    padding: 20px 18px;
+  }
+}

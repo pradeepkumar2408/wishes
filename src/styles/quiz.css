@@ -1,0 +1,174 @@
+/* Interactive 3D Flip Cards */
+.flip-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 28px;
+  perspective: 1000px;
+}
+
+.flip-card-item {
+  height: 240px;
+  cursor: pointer;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.flip-card-item.flipped .flip-card-inner,
+.flip-card-item:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-glass);
+}
+
+.flip-card-front {
+  background: var(--bg-card);
+  box-shadow: var(--shadow-md);
+}
+
+.flip-card-number {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--primary);
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.flip-card-front-title {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.flip-card-hint {
+  font-size: 0.82rem;
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.flip-card-back {
+  background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+  color: #ffffff;
+  transform: rotateY(180deg);
+  box-shadow: var(--shadow-lg);
+}
+
+.flip-card-back-text {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Floating Balloons Section */
+.balloons-bar-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 40px 10px;
+}
+
+.floating-balloon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  position: relative;
+  animation: balloonFloat 4s ease-in-out infinite alternate;
+}
+
+.floating-balloon:nth-child(2) { animation-delay: 0.8s; }
+.floating-balloon:nth-child(3) { animation-delay: 1.6s; }
+.floating-balloon:nth-child(4) { animation-delay: 2.4s; }
+.floating-balloon:nth-child(5) { animation-delay: 3.2s; }
+
+@keyframes balloonFloat {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-16px) rotate(3deg); }
+  100% { transform: translateY(-6px) rotate(-2deg); }
+}
+
+.balloon-body {
+  width: 76px;
+  height: 92px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.3rem;
+  box-shadow: inset -6px -6px 12px rgba(0,0,0,0.15), 0 8px 20px rgba(0,0,0,0.12);
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.balloon-body::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 7px solid currentColor;
+}
+
+.balloon-string {
+  width: 2px;
+  height: 48px;
+  background: rgba(150, 150, 150, 0.4);
+}
+
+.floating-balloon:hover .balloon-body {
+  transform: scale(1.15);
+}
+
+.balloon-popped-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  padding: 14px 22px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--primary);
+  z-index: 9999;
+  animation: fadeUp 0.3s ease;
+  backdrop-filter: blur(12px);
+}
