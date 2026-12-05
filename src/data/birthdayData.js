@@ -30,21 +30,27 @@ export const initialBirthdayData = {
       title: "The Very First Spark",
       date: "Spring Memories",
       category: "Early Days",
-      image: "/photos/asha-portrait-1.png",
+      image: "/photos/chapter%201/asha-portrait-1.png",
       caption: "This is the first time you've shared a picture of yourself without hesitation.",
       story: "",
       photos: [
         {
           id: "photo-1-1",
-          url: "/photos/asha-portrait-1.png",
+          url: "/photos/chapter%201/asha-portrait-1.png",
           caption: "This is the first time you've shared a picture of yourself without hesitation.",
           date: "Spring Memories"
         },
         {
           id: "photo-1-2",
-          url: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80",
-          caption: "Under the golden sky, sharing little secrets that made our friendship timeless.",
-          date: "Spring Days"
+          url: "/photos/chapter%201/img%202.jpeg",
+          caption: "This is the first time you've shared a picture of yourself without hesitation.",
+          date: "Spring Memories"
+        },
+        {
+          id: "photo-1-3",
+          url: "/photos/chapter%201/img%203.jpeg",
+          caption: "This is the first time you've shared a picture of yourself without hesitation.",
+          date: "Spring Memories"
         }
       ]
     },
@@ -53,13 +59,37 @@ export const initialBirthdayData = {
       title: "Picture of Us",
       date: "Summer Breeze",
       category: "Adventures",
-      image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+      image: "/photos/chapter%202/img%2011.jpeg",
       caption: "Chasing sunsets, quiet walks, and catching your silhouette in the soft golden rays.",
       story: "No matter where we were, you always noticed the little wonders in life. Your enthusiasm is contagious.",
       photos: [
         {
           id: "photo-2-1",
-          url: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+          url: "/photos/chapter%202/img%2011.jpeg",
+          caption: "Chasing sunsets, quiet walks, and catching your silhouette in the soft golden rays.",
+          date: "Summer Breeze"
+        },
+        {
+          id: "photo-2-2",
+          url: "/photos/chapter%202/img%2013.jpeg",
+          caption: "Chasing sunsets, quiet walks, and catching your silhouette in the soft golden rays.",
+          date: "Summer Breeze"
+        },
+        {
+          id: "photo-2-3",
+          url: "/photos/chapter%202/img%2014.jpeg",
+          caption: "Chasing sunsets, quiet walks, and catching your silhouette in the soft golden rays.",
+          date: "Summer Breeze"
+        },
+        {
+          id: "photo-2-4",
+          url: "/photos/chapter%202/img%2015.jpeg",
+          caption: "Chasing sunsets, quiet walks, and catching your silhouette in the soft golden rays.",
+          date: "Summer Breeze"
+        },
+        {
+          id: "photo-2-5",
+          url: "/photos/chapter%202/img%2016.jpeg",
           caption: "Chasing sunsets, quiet walks, and catching your silhouette in the soft golden rays.",
           date: "Summer Breeze"
         }
@@ -70,13 +100,19 @@ export const initialBirthdayData = {
       title: "My Favorite Pictures Ever",
       date: "Autumn Days",
       category: "Cozy Moments",
-      image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80",
+      image: "/photos/chapter%203/img%2010.jpeg",
       caption: "These pictures make me happy every time I look at them. ❤️",
       story: "",
       photos: [
         {
           id: "photo-3-1",
-          url: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80",
+          url: "/photos/chapter%203/img%2010.jpeg",
+          caption: "These pictures make me happy every time I look at them. ❤️",
+          date: "Autumn Days"
+        },
+        {
+          id: "photo-3-2",
+          url: "/photos/chapter%203/img%2012.jpeg",
           caption: "These pictures make me happy every time I look at them. ❤️",
           date: "Autumn Days"
         }
@@ -87,13 +123,13 @@ export const initialBirthdayData = {
       title: "Never Forgot This Picture",
       date: "Winter Cozy",
       category: "Fun & Laughs",
-      image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80",
+      image: "/photos/chapter%204/img%2020.jpeg",
       caption: "First NightMare",
       story: "",
       photos: [
         {
           id: "photo-4-1",
-          url: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80",
+          url: "/photos/chapter%204/img%2020.jpeg",
           caption: "First NightMare",
           date: "Winter Cozy"
         }
@@ -104,13 +140,31 @@ export const initialBirthdayData = {
       title: "Wonderful Pictures 😂",
       date: "Special Nights",
       category: "Magic",
-      image: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80",
+      image: "/photos/chapter%205/img%2031.jpeg",
       caption: "All the unforgetfull images",
       story: "",
       photos: [
         {
           id: "photo-5-1",
-          url: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80",
+          url: "/photos/chapter%205/img%2031.jpeg",
+          caption: "All the unforgetfull images",
+          date: "Special Nights"
+        },
+        {
+          id: "photo-5-2",
+          url: "/photos/chapter%205/img%2033.jpeg",
+          caption: "All the unforgetfull images",
+          date: "Special Nights"
+        },
+        {
+          id: "photo-5-3",
+          url: "/photos/chapter%205/img%2034.jpeg",
+          caption: "All the unforgetfull images",
+          date: "Special Nights"
+        },
+        {
+          id: "photo-5-4",
+          url: "/photos/chapter%205/img%2035.jpeg",
           caption: "All the unforgetfull images",
           date: "Special Nights"
         }
